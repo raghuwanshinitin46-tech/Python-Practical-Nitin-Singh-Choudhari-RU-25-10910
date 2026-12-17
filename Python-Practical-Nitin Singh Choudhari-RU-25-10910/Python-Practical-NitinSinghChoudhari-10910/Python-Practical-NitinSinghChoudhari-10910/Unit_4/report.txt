@@ -1,0 +1,13 @@
+SERVER LOG REPORT
+Total lines: 25
+Total words: 160
+Total characters: 1280
+INFO: 15
+WARNING: 5
+ERROR: 5
+Top 5 words in messages:
+  user: 10
+  successful: 10
+  login: 5
+  database: 5
+  connection: 5
